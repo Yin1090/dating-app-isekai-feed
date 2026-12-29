@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "feed_version": "2026.12.29.0730",
-  "updated_at": "2026-12-29T07:30:17.717018500+00:00",
+  "feed_version": "2026.12.29.0850",
+  "updated_at": "2026-12-29T08:51:00.119555700+00:00",
   "app_version": "7.1.0",
   "apk_download_url": "",
   "apk_sha256": "",
@@ -9,22 +9,22 @@
   "win_update_sha256": "",
   "win_setup_url": "",
   "changelog": [
-    "Phát hành Chẳng Ai Hẹn Hò Với Tôi, Nên Tôi Dùng App Hẹn Hò Triệu Hồi Bạn Gái Từ Dị Giới — Tập 1: 9 chương (gồm tranh màu đầu tập), 69,505 từ Việt, 12 ảnh gốc."
+    "Phát hành Chẳng Ai Hẹn Hò Với Tôi, Nên Tôi Dùng App Hẹn Hò Triệu Hồi Bạn Gái Từ Dị Giới — Tập 1: 9 chương (gồm tranh màu đầu tập), 69,463 từ Việt, 12 ảnh gốc."
   ],
-  "library_sha256": "31c33bbd9feee95993733ca856c2a75946d40a81c807ded31eb98e43409ca12b",
-  "total_bytes": 6845087,
+  "library_sha256": "3889805ceca2642e9452946a4f4d3211692e5168281c7e49988558c97ada86e9",
+  "total_bytes": 6853569,
   "encrypted": "CHMR2",
   "owner_verifier": "Q0hNVjEBNqXq4u7Sw+Ez8zHYvkODUwT2C1llHpbGwrZR5u8Ky2E4Y8iS6U1LcOzvPhIRa29GNDoozthC/aj6ws5/ujZG9LI=",
   "files": [
     {
       "path": "library.json",
-      "sha256": "31c33bbd9feee95993733ca856c2a75946d40a81c807ded31eb98e43409ca12b",
+      "sha256": "3889805ceca2642e9452946a4f4d3211692e5168281c7e49988558c97ada86e9",
       "size": 3836,
       "kind": "library"
     },
     {
       "path": "books/vol1/chapters/ch00_gallery.json",
-      "sha256": "5ff6600d0a97666c27521f46ff985cbbe810f921ef0d28b697291ab81a631da0",
+      "sha256": "3f24afbaeb6c44a1c624f6e39b500f99f8aa84e19057a8ca0681d0489e15fe65",
       "size": 1402,
       "kind": "chapter",
       "volume": 1,
@@ -32,23 +32,23 @@
     },
     {
       "path": "books/vol1/chapters/ch01.json",
-      "sha256": "dbe8eaf4949706731bdb7a73f9c378b6841e27c27c2e5a1fb84346b18eec0f22",
-      "size": 47411,
+      "sha256": "e8483f117f3749e22110da242c9195df91fa56258e7d9c8a6d7fad3b827f3414",
+      "size": 47437,
       "kind": "chapter",
       "volume": 1,
       "chapter_id": "ch01"
     },
     {
       "path": "books/vol1/chapters/ch02.json",
-      "sha256": "bea1ab55d59be1eb2b7028f4b5bf9628624b92ffa422a20a36b45aa28e622acd",
-      "size": 263937,
+      "sha256": "971bc04fb3b4bca7ae1312ca1d03e675ce6d870f9f18498d28d1da3e2995ef11",
+      "size": 268127,
       "kind": "chapter",
       "volume": 1,
       "chapter_id": "ch02"
     },
     {
       "path": "books/vol1/chapters/ch03.json",
-      "sha256": "9a999d1bab314b8440a33de937c735fcc8bf1c23e10b60044e193357d82c5551",
+      "sha256": "48bd06546956fde295e28c55b19beae646a8bdbdf88a8e7dc348065e8d0486b0",
       "size": 244804,
       "kind": "chapter",
       "volume": 1,
@@ -56,7 +56,7 @@
     },
     {
       "path": "books/vol1/chapters/ch04.json",
-      "sha256": "6fbcb7ace9636f24aeef98b145e4b27e59c523e3bfba05d739891e32b3d898db",
+      "sha256": "7d0d71e129ef03882d9226c88d7f560f115195058c91335b39ef3e7b9ddabf23",
       "size": 60218,
       "kind": "chapter",
       "volume": 1,
@@ -64,23 +64,23 @@
     },
     {
       "path": "books/vol1/chapters/ch05.json",
-      "sha256": "28a0b96a91075e20468d99e8deb1276f887d17cd0126e98cf7d64ec7adc1fda1",
-      "size": 253284,
+      "sha256": "51f13566cc1819cd8104b6776f53ecdb75d31ecd46c33fdd6394a44db5aa20e1",
+      "size": 253136,
       "kind": "chapter",
       "volume": 1,
       "chapter_id": "ch05"
     },
     {
       "path": "books/vol1/chapters/ch06.json",
-      "sha256": "663bd7777246815512524816c1778725dc72b2733874bcd862c887c041215ab6",
-      "size": 245843,
+      "sha256": "bdb8690daf6519e834c7028dfa15558348e01cb69ac6ae2edc50e117ff3bebef",
+      "size": 250257,
       "kind": "chapter",
       "volume": 1,
       "chapter_id": "ch06"
     },
     {
       "path": "books/vol1/chapters/ch07.json",
-      "sha256": "a80e842b73954e91c8c532a44840d202236c52b3012095d5cd3c1c39ddfd6f74",
+      "sha256": "2c1cab9407dd5191bd192ebd3dbce26319d481aed3a6c1872968f09562e030e5",
       "size": 7231,
       "kind": "chapter",
       "volume": 1,
@@ -88,7 +88,7 @@
     },
     {
       "path": "books/vol1/chapters/ch08.json",
-      "sha256": "c8b67194bd6fb2462a0d18dcee4b13e98aea40e5f09f555507596140da6b3e2a",
+      "sha256": "8b367da9528fdb664154fe5df69d4e607e46dc45726f67e13d908f7cc740a5d1",
       "size": 4364,
       "kind": "chapter",
       "volume": 1,
@@ -96,91 +96,91 @@
     },
     {
       "path": "assets/vol1/img_001_cover.jpg",
-      "sha256": "bb3ae764e0b133b7b4aefc6bc53916b656533a05dcc8290771834e1c2491f84a",
+      "sha256": "9ad631456e5775872080e713df88c59eb19e2d22dd2a9a97a22a9d5c3fd09b36",
       "size": 196313,
       "kind": "asset",
       "volume": 1
     },
     {
       "path": "assets/vol1/img_002_color_01.jpg",
-      "sha256": "c9718c184a9ffb280b9032cf2ebb9af49ed242bcae76e96f1faa77ac172e79cf",
+      "sha256": "f04d33a4643c815779c3ecaec5b5051af6f852859a046d8d525b0e1fafef5413",
       "size": 1360452,
       "kind": "asset",
       "volume": 1
     },
     {
       "path": "assets/vol1/img_003_color_02.jpg",
-      "sha256": "62b11a4cd6706488a69dc036d6a909dc0f432ec39c2b8b6d6dfb3744bdf72e5d",
+      "sha256": "f9104b09a054b94e28c332bd8ec72f8be19728645da60934b70adb5131ccb898",
       "size": 1285063,
       "kind": "asset",
       "volume": 1
     },
     {
       "path": "assets/vol1/img_004_color_03.jpg",
-      "sha256": "6fe88103893bdfa683c108fb7302fd7a2edb6b1a392771c447ab4af00c1d2e18",
+      "sha256": "f978b12ab9de82baace8691f7e1b6ae27ada00e5501644427ccc16c8e69d828c",
       "size": 1006117,
       "kind": "asset",
       "volume": 1
     },
     {
       "path": "assets/vol1/img_005_color_04.jpg",
-      "sha256": "fd2f4b6cfec6ba27a164fd1d780af1e9bdb1802fec1a2b6f32350f9a3a8c7a9f",
+      "sha256": "c200c262494acc1d89f64efac0c22703a4f7af52cc45b2f066ca7ebba4c35e95",
       "size": 1111265,
       "kind": "asset",
       "volume": 1
     },
     {
       "path": "assets/vol1/img_006_color_05.jpg",
-      "sha256": "61c4e0ab1be56fe91b8cd7ace1e8ed2fc9de2f938412dd0529b9bdbffa5111bf",
+      "sha256": "5bc73acb408e6eda4ea7f72f04553081d0ae0de637ee9debc2085df35da281a0",
       "size": 290025,
       "kind": "asset",
       "volume": 1
     },
     {
       "path": "assets/vol1/img_007_ch02_p030.jpg",
-      "sha256": "eef6b979f61b25f39ba91831c2c6939fd4e8d24d72bff8670ce9fe80166eda54",
+      "sha256": "b85a860cea6685c4d91412b4ab3871ead3680d411c58761c5832f840cff42c73",
       "size": 91702,
       "kind": "asset",
       "volume": 1
     },
     {
       "path": "assets/vol1/img_008_ch02_p054.jpg",
-      "sha256": "996a9ab383afa6187638ed64d599267e4787b8dd7f74f5a13f91670741650988",
+      "sha256": "4c5b0a202f07e8f8129cb157c7ff1c9d1c1ccc8b44299096695b1ec47ec47a14",
       "size": 84277,
       "kind": "asset",
       "volume": 1
     },
     {
       "path": "assets/vol1/img_009_ch03_p107.jpg",
-      "sha256": "5dda60038e204eddfd851b9dbe2ae693cf877ff95a5778f1a07dd72ed8e20403",
+      "sha256": "47892718ba6437ec92297812fd9850691a1c37180e7c5a12a2701a57b2915eba",
       "size": 65603,
       "kind": "asset",
       "volume": 1
     },
     {
       "path": "assets/vol1/img_010_ch03_p128.jpg",
-      "sha256": "2cbe6c715310918d71b4d1f085df3ab149b36ed1d919eb6a087e2b13604f746c",
+      "sha256": "5df1cd931c9e0df110f8c8efc1da27b5c91abd3df1b4e243015637a01fb40b4b",
       "size": 82462,
       "kind": "asset",
       "volume": 1
     },
     {
       "path": "assets/vol1/img_011_ch05_p161.jpg",
-      "sha256": "6c79e2171931b7ffc8add78163fb5748a5aa0115ac4241481667d2fea5bd8cc7",
+      "sha256": "785fce2d6036ba892768c88bb07f0ca54f0a486f445564da76226be2359611e3",
       "size": 70335,
       "kind": "asset",
       "volume": 1
     },
     {
       "path": "assets/vol1/img_012_ch06_p237.jpg",
-      "sha256": "84597842c3a6e8f881b87913ea072c658d86e4ca8138dadf6d04d1d5e03da350",
+      "sha256": "74992dcf780ffc874f0076f93e9295b9c2717bb5a7d8203a1c7b9d799572dbe2",
       "size": 63036,
       "kind": "asset",
       "volume": 1
     },
     {
       "path": "books/vol1/meta.json",
-      "sha256": "af028b278335927dc0f3cd9dbcdc2d0fcfc62ab5bcb80c7b20499e66ded2b824",
+      "sha256": "892f870b7a5d1da488cb5c16e5aa1a387d4d755c7f1e9f8754bd4a70702fc382",
       "size": 6107,
       "kind": "meta",
       "volume": 1
